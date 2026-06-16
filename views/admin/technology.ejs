@@ -1,0 +1,40 @@
+<%- include('header.ejs'); %>
+<%- include('nav.ejs'); %>
+      <!-- partial -->
+<div class="main-panel">
+    <div class="content-wrapper">
+    
+     <div class="row">
+        <div class="col-12 p-4 border bg-secondary" >
+            <h2>Technology Logo Add</h2>
+            <form action="/admin/technology_save" method="post" enctype="multipart/form-data">
+                <label>Choose New Logo</label>
+                <input type="file" name="technology_logo" class="form-control"/>
+                <button class="btn btn-primary mt-4">Save</button>
+            </form>
+        </div>
+        <div class="col-12" p-4>
+            <h2>technology logo list</h2>
+            <table border="1" width="100%" >
+                <tr>
+                    <th>Sr .No</th>
+                    <th>Logo</th>
+                    <th>Status</th>
+                </tr>
+                <% for(var i=0; i<data.length;i++){ %>
+                    <tr>
+                        <td><%= i+1 %></td>
+                        <td>
+                            <img src="/images/<%=data[i].technology_logo%>" height="100px"/>
+                        </td>
+                        <td>
+                            <a><button class="btn btn-primary">Delete</button></a>
+                              <a><button class="btn btn-primary">Edit</button></a>
+
+                        </td>
+                    </tr>
+               <% } %>
+            </table>
+        </div>
+</div>
+<%- include('footer.ejs'); %>

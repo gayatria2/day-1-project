@@ -1,0 +1,39 @@
+<%- include('header.ejs'); %>
+<%- include('nav.ejs'); %>
+      <!-- partial -->
+<div class="main-panel">
+    <div class="content-wrapper">
+         <div class="row">
+        <div class="col-12">
+            <h1> About Page Data Update </h1>
+            <form action="/admin/about_update " method="post" enctype="multipart/form-data">
+                <label>Photo</label>
+                <input type="hidden"    class="form-control mt-3" name="my_old_photo"  value="<%=data.my_photo%>"/>
+                <input type="file"    class="form-control mt-3" name="my_photo"/>
+                <img src="/images/<%=data.my_photo%>" width="100px"/>
+                <label>About Desc</label>
+                <input type="text" class="form-control mt-3"  name="my_desc"  value="<%=data.my_desc%>"/>
+                <label>Name</label>
+                <input type="text"   class="form-control mt-3" name="my_name"  value="<%=data.my_name%>" />
+                 <label>DOB</label>
+                <input type="date" class="form-control mt-3"  name="my_dob"  value="<%=data.my_dob%>"/>
+                 <label>Address</label>
+                <input type="text"  class="form-control mt-3" name="my_address"  value="<%=data.my_address%>"/>
+                 <label>Email</label>
+                <input type="text"  class="form-control mt-3"  name="my_email"  value="<%=data.my_email%>"/>
+                 <label>Phone</label>
+                <input type="text"  class="form-control mt-3"  name="my_phone"  value="<%=data.my_phone%>"/>
+                 <label>Project Count</label>
+                <input type="text" class="form-control mt-3"  name="my_project"  value="<%=data.my_project%>"/>
+
+                <button class="btn btn-primary mt-4">Form Update</button>
+            </form>
+        </div>
+    </div>
+
+</div>
+</div>
+
+    
+</div>
+<%- include('footer.ejs'); %>

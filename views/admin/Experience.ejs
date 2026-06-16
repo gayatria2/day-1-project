@@ -1,0 +1,52 @@
+<%- include('header.ejs'); %>
+<%- include('nav.ejs'); %>
+      <!-- partial -->
+<div class="main-panel">
+    <div class="content-wrapper">
+    <div class="row">
+        <div class="col-12 p-4 border bg-secondary" >
+            <h2>Experience Form Page</h2>
+            <form action="/admin/Experience_save" method="post" enctype="multipart/form-data" >
+                <label>Year </label>
+                <input type="date" name="p_year" class="form-control"  mt-3  />
+                 <label>Heading</label>
+                 <input type="text" name="p_heading" class="form-control" mt-3 />
+                 <label>Desc</label>
+                 <input type="text" name="p_desc" class="form-control" mt-3  />
+                  <label>Paragraph</label>
+                 <input type="text" name="p_paragraph" class="form-control" mt-3 />
+                 <button class="btn btn-primary mt-4">Save</button>
+            </form>
+
+</div>
+ <div class="col-12" p-4>
+            <h2>Experience Information List</h2>
+            <table border="1" width="100%">
+                <tr>
+                    <th>Sr.No</th>
+                    <th>Year</th>
+                    <th>Heding</th>
+                    <th>Desc</th>
+                    <th>Paragraph</th>
+                </tr>
+                    <% for(var i=0; i<data.length;i++){ %>
+                 <tr>
+                        <td><%= i+1 %></td>
+                        <td><%= data[i].p_year %></td>
+                         <td><%= data[i].p_heading %></td>
+                          <td><%= data[i].p_desc %></td>
+                           <td><%= data[i].p_paragraph %></td>
+                    
+                        
+                        <td>
+                            <a><button class="btn btn-primary" mt-2>Delete</button></a>
+                              <a><button class="btn btn-primary" mt-2>Edit</button></a>
+
+                        </td>
+                    </tr>
+                       <% } %>
+                    
+            
+                </table>
+ </div>
+<%- include('footer.ejs'); %>

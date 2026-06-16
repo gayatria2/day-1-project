@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Ronaldo - Portfolio Template</title>
+    <!-- <link rel="icon" type="image/svg+xml" href="https://preview.colorlib.com/theme/ronaldo/favicon.svg"> -->
+    <link rel="stylesheet" type="text/css" href="user/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+   <header>
+        <nav class="navbar">
+            <div class="logo"><span>R</span>onaldo</div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Resume</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">My Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+           </nav>
+          </header>
+
+         <section class="hero">
+            <div class="hero-content">
+            <p class="greeting"><%=slider.slider_title_first%></p>
+            <h1><%=slider.slider_title_big%></h1>
+            <!-- <h2>I'm a <span id="typing"><%=slider.slider_typing_sen1%>,<%=slider.slider_typing_sen2%>,<%=slider.slider_typing_sen3%>
+            </span></h2> -->
+          <h2>
+   I'm a 
+   <span id="typing"></span>
+</h2>
+<!-- <script>
+
+var typed = new Typed("#typing", {
+    strings: [
+        "<%= slider.slider_typing_sen1 %>",
+        "<%= slider.slider_typing_sen2 %>",
+        "<%= slider.slider_typing_sen3 %>"
+    ],
+
+    typeSpeed: 100,
+    backSpeed: 50,
+    loop: true
+});
+
+</script> -->
+
+  
+      
+      
+
+        
+</script>
+        </div>
+        </section>
+       <!-- second page -->
+       <section id="about" class="about-section">
+        <div class="container">
+        <div class="about-flex">
+         <div class="about-image">
+         <img src="/images/<%=about.my_photo%>">
+         </div>
+
+            <div class="about-content">
+                <h2 class="section-title">About Me</h2>
+                <p class="description">
+                    <%=about.my_desc%>
+                </p>
+                
+                <ul class="info-list">
+                    <li><strong>Name:</strong> <span> <%=about.my_name%></span></li>
+                    <li><strong>Date of birth:</strong> <span> <%=about.my_dob%></span></li>
+                    <li><strong>Address:</strong> <span> <%=about.my_address%></span></li>
+                    <li><strong>Zip code:</strong> <span> 1000</span></li>
+                    <li><strong>Email:</strong> <span> <%=about.my_email%></span></li>
+                    <li><strong>Phone:</strong> <span> <%=about.my_phone%></span></li>
+                </ul>
+        
+                 <button class="cv-btn">DOWNLOAD CV</button>
+
+         <div class="counter-box">
+         <h3 id="project-count"><%=about.my_project%></h3>
+         <p>Project complete</p>
+     </div>
+     </div>
+     </div>
+ </div>
+</section>
+
+   <section class="client-section">
+  <div class="container">
+
+    <div class="logo-container">
+
+      <% for(var i = 0; i < technology.length; i++){ %>
+
+        <div class="logo-box">
+          <img src="/images/<%= technology[i].technology_logo %>">
+        </div>
+
+      <% } %>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- 3rd page -->
+ 
+<div class="resume-container">
+        <nav class="resume-sidebar">
+            <ul>
+                <li><a href="#education" class="nav-link active">Education</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#awards" class="nav-link">Awards</a></li>
+            </ul>
+        </nav>
+
+ <main class="resume-content">
+            
+     <section id="education" class="resume-section">
+        <h2 class="section-title">Education</h2>
+
+        <% for(var i=0; i<edu.length; i++){ %>
+
+<div class="card">
+
+    <span class="year">
+        <%= edu[i].g_year %>
+    </span>
+
+    <h3><%= edu[i].g_heading %></h3>
+
+    <p class="institution">
+        <%= edu[i].g_desc %>
+    </p>
+
+    <p><%= edu[i].g_paragraph %></p>
+
+</div>
+
+<% } %>
+
+        <!-- <h2 class="section-title">Education</h2>
+    <div class="card">
+         
+       <span class="year">23-34-45</span>
+       
+       <h3>Bachelor of Science in Computer Science</h3>
+       <p class="institution">Stanford University</p>
+       <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+    </div>
+    <div class="card">
+       <span class="year">2028-2030</span>
+       <h3>Master's in Human-Computer Interaction</h3>
+       <p class="institution">MIT Media Lab</p>
+        <p>It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+    </div> -->
+    </section>
+
+     <section id="experience" class="resume-section">
+        <h2 class="section-title">Experience</h2>
+
+        <% for(var i=0; i<experience.length; i++){ %>
+
+<div class="card">
+
+    <span class="year">
+        <%= experience[i].p_year %>
+    </span>
+
+    <h3><%= experience[i].p_heading %></h3>
+
+    <p class="institution">
+        <%= experience[i].p_desc %>
+    </p>
+
+    <p><%= experience[i].p_paragraph %></p>
+
+</div>
+
+<% } %>
+
+                <!-- <h2 class="section-title">Experience</h2>
+                <div class="card">
+                    <span class="year">2030-2032</span>
+                    <h3>Software Developer</h3>
+                    <p class="institution">Cambridge University</p>
+                    <p>Focused on backend development and system architecture using Node.js.</p>
+                </div>
+                <div class="card">
+                    <span class="year">2030-2032</span>
+                    <h3>Art & Creative Director</h3>
+                    <p class="institution">Side Tech</p>
+                    <p>Leading creative teams for high-end web applications.</p>
+                </div>
+            </section> -->
+
+            <section id="skills" class="resume-section">
+                <h2 class="section-title">Skills</h2>
+
+                   <% for(var i=0; i<awards.length; i++){ %>
+
+<div class="card">
+
+    <span class="year">
+        <%= awards[i].f_year %>
+    </span>
+
+    <h3><%= awards[i].f_heading %></h3>
+
+    <p class="institution">
+        <%= awards[i].f_desc %>
+    </p>
+
+    <p><%= awards[i].f_paragraph %></p>
+
+</div>
+
+<% } %>
+
+                <!-- <div class="card">
+                    <span class="year">Technical Skills</span>
+                    <h3>Web Designer & WordPress Developer</h3>
+                    <p class="institution">Advanced Proficiency</p>
+                    <p>HTML, CSS, JavaScript, Node.js, Express, and EJS templating.</p>
+                </div>
+            </section>
+
+            <section id="awards" class="resume-section">
+                <h2 class="section-title">Awards</h2>
+                <div class="card">
+                    <span class="year">2030-2032</span>
+                    <h3>Top 10 Web Developer</h3>
+                    <p class="institution">Cambridge University</p>
+                    <p>Recognized for excellence in full-stack development projects.</p>
+                </div>
+                <div class="card">
+                    <span class="year">2030-2032</span>
+                    <h3>Top 5 Leadership Excellence Winner</h3>
+                    <p class="institution">Cambridge University</p>
+                    <p>Awarded for leading successful student-led tech initiatives.</p>
+                </div> -->
+            </section>
+
+        </main>
+    </div>
+
+
+    <!-- 4rth page -->
+     <section class="services-container">
+        <div class="services-header">
+            <h1>Services</h1>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-brands fa-searchengin"></i></div>
+                <h3>WEB DESIGN</h3>
+                <div class="line"></div>
+                <p>Creating beautiful, responsive websites that engage users and drive results.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-brands fa-slack"></i></div>
+                <h3>PHOTOGRAPHY</h3>
+                <div class="line"></div>
+                <p>Professional photography services for products, portraits, and brand imagery.</p>
+            </div>
+
+        
+             <div class="service-card">
+                <div class="icon-box"><i class="fa-brands fa-wordpress"></i></div>
+                <h3>WEB DEVELOPMENT</h3>
+                <div class="line"></div>
+                <p>Building robust, scalable web applications with modern technologies.</p>
+            </div>  
+            <!-- c -->
+
+           <div class="service-card">
+                <div class="icon-box"><i class="fa-brands fa-codepen"></i></div>
+                <h3>APP DEVELOPMENT</h3>
+                <div class="line"></div>
+                <p>Native and cross-platform mobile apps that deliver exceptional user experiences.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-brands fa-searchengin"></i></div>
+                <h3>BRANDING</h3>
+                <div class="line"></div>
+                <p>Crafting memorable brand identities that resonate with your target audience.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-box"><i class="fa-solid fa-lightbulb"></i></div>
+                <h3>PRODUCT STRATEGY</h3>
+                <div class="line"></div>
+                <p>Strategic planning and roadmapping to bring your product vision to life.</p>
+            </div>
+        </div>
+    </section>
+
+      <!-- backend -->
+       <!-- <section id="services">
+        <div class="container">
+            <h2 class="section-title">service</h2>
+            <p class="section-sub">Far far away, behind the word mountains, far from the countries Vokalia and
+                Consonantia</p>
+            <div class="services-grid">
+                <% for(var i=0; i < service.length; i++){ %>
+                    <div class="service-card"><i class="fa-solid <%= service[i].icon %>"></i>
+                        <h4>
+                            <%= service[i].title %>
+                        </h4>
+                        <p>
+                            <%= service[i].description %>
+                        </p>
+                    </div>
+
+                    <% } %>
+                        <div class="service-card"><i class="fa-solid fa-flask"></i>
+                            <h4>PHOTOGRAPHY</h4>
+                            <p>Professional photography services for products and brands.</p>
+                        </div>
+                        <div class="service-card"><i class="fa-solid fa-code"></i>
+                            <h4>WEB DEVELOPMENT</h4>
+                            <p>Building scalable web applications.</p>
+                        </div>
+            </div>
+        </div>
+    </section> -->
+
+
+
+
+    <!-- 5 page -->
+     <section id="projects" class="projects-container">
+    <div class="projects-header">
+        <h1>Our Projects</h1>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+    </div>
+
+    <div class="projects-grid">
+        <div class="project-card">
+            <img src="https://preview.colorlib.com/theme/ronaldo/images/work-1.jpg">
+            <div class="project-overlay">
+                <div class="overlay-text">
+                    <h3>Web Design</h3>
+                    <p>Branding</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://preview.colorlib.com/theme/ronaldo/images/work-2.jpg" >
+            <div class="project-overlay">
+                <div class="overlay-text">
+                    <h3>App Development</h3>
+                    <p>UI/UX Design</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://preview.colorlib.com/theme/ronaldo/images/work-3.jpg" >
+            <div class="project-overlay">
+                <div class="overlay-text">
+                    <h3>Photography</h3>
+                    <p>Media</p>
+                </div>
+            </div>
+        </div>
+
+          <!-- <% for(var i=0; i<proo.length;i++){ %>
+<div class="project-card">
+    <img src="/images/<%=proo[i].proo_photo%>" height="100px"/>
+
+</div>
+
+<% } %> -->
+
+        <div class="project-card">
+             <img src="https://preview.colorlib.com/theme/ronaldo/images/work-2.jpg" >
+            <div class="project-overlay">
+                <div class="overlay-text">
+                    <h3>Logo Design</h3>
+                    <p>Graphic</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://preview.colorlib.com/theme/ronaldo/images/work-5.jpg">
+            <div class="project-overlay">
+                <div class="overlay-text">
+                    <h3>Web Development</h3>
+                    <p>Backend</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="https://preview.colorlib.com/theme/ronaldo/images/work-6.jpg">
+            <div class="project-overlay">
+                <div class="overlay-text">
+                    <h3>Product Strategy</h3>
+                    <p>Marketing</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- 6-page -->
+ <section class="stats-section">
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h2 class="counter" data-target="100">0</h2>
+            <p>AWARDS</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="1200">0</h2>
+            <p>PROJECTS</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="1200">0</h2>
+            <p>CLIENTS</p>
+        </div>
+        <div class="stat-card">
+            <h2 class="counter" data-target="500">0</h2>
+            <p>COFFEES</p>
+        </div>
+    </div>
+</section>
+
+<section id="blog" class="blog-section">
+    <div class="blog-header">
+        <h1>Our Blog</h1>
+        <p>Far far away, behind the word mountains, far from the countries<br> Vokalia and Consonantia</p>
+    </div>
+
+   
+</section>
+
+<!-- 7-page -->
+ 
+
+      <!-- <section  id="blog" class="blog-section">            
+    <div class="container">
+        <h2 class="section-title">Our Blog</h2>
+        <div class="blog-grid">
+            
+            <div class="blog-card">
+                <div class="blog-img">
+                    <img src="https://preview.colorlib.com/theme/ronaldo/images/image_1.jpg" >
+                </div>
+                <div class="blog-text">
+                    <h3><a href="#">Why Lead Generation is Key for Business Growth</a></h3>
+                    <div class="meta">
+                        <span>March 10, 2026</span>
+                        <span>Admin</span>
+                        <span>💬 3</span>
+                    </div>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary...</p>
+                </div>
+            </div> -->
+
+            <!-- <div class="blog-card">
+                <div class="blog-img">
+                    <img src="https://preview.colorlib.com/theme/ronaldo/images/image_2.jpg">
+                </div>
+                <div class="blog-text">
+                    <h3><a href="#">Why Lead Generation is Key for Business Growth</a></h3>
+                    <div class="meta">
+                        <span>March 10, 2026</span>
+                        <span>Admin</span>
+                        <span>💬 3</span>
+                    </div>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary...</p>
+                </div>
+            </div> -->
+
+            <!-- <div class="blog-card">
+                <div class="blog-img">
+                    <img src="https://preview.colorlib.com/theme/ronaldo/images/image_3.jpg">
+                </div>
+                <div class="blog-text">
+                    <h3><a href="#">Why Lead Generation is Key for Business Growth</a></h3>
+                    <div class="meta">
+                        <span>March 10, 2026</span>
+                        <span>Admin</span></p>
+                         <span>💬 3</span>
+                    </div>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary...</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section> -->
+
+<section id="blog" class="blog-section">
+    <div class="container">
+        <h2 class="section-title">Our Blog</h2>
+
+        <div class="blog-grid">
+
+            <% for(var i=0; i<blog.length; i++){ %>
+
+            <div class="blog-card">
+                <div class="blog-img">
+                    <img src="/images/<%= blog[i].blog_photo %>">
+                </div>
+
+                <div class="blog-text">
+                    <h3>
+                        <a href="#">
+                            <%= blog[i].blog_title %>
+                        </a>
+                    </h3>
+
+                    <div class="meta">
+                         <span><%= blog[i].blog_date %></span>
+                          <span><%= blog[i].author %></span>
+                         
+
+                       
+                    
+                    
+                    </div>
+
+                    <p>
+                        <%= blog[i].description %>
+                    </p>
+                </div>
+            </div>
+
+            <% } %>
+
+        </div>
+    </div>
+</section>
+
+<!-- 8-page -->
+ <section class="freelance-section">
+    <div class="overlay"></div> <div class="container freelance-content">
+        <h2>I'm <span>Available</span> for freelancing</h2>
+        <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+        <a href="#" class="btn-hire">HIRE ME</a>
+    </div>
+</section>
+
+<!-- 9-page -->
+<!-- <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-subtitle">
+                Let’s connect for web development, projects, or freelance opportunities.
+            </p>
+
+            <div class="contact-grid">
+     <% for(var i=0; i<contact_info.length; i++){ %>
+
+    <div class="contact-card">
+         <div class="icon-box">
+         <i class="fa-solid <%= contact_info[i].icon %>"></i> </div>
+          <h3>
+            <%= contact_info[i].title %></h3>
+           <p>
+            <%= contact_info[i].details %>
+        </p>
+     </div>
+
+<% } %> -->
+
+<section class="contact-section">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p class="subtitle">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Address</h3>
+                    <p>198 West 21th Street, <br> Suite 721 New York NY 10016</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+1235235598">+1 235 2355 98</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="icon-box"><i class="fa-solid fa-paper-plane"></i></div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:info@yoursite.com">info@yoursite.com</a></p>
+                </div>
+
+ <!-- <div class="contact-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h3>Phone</h3>
+                    <p>+91 00000 00000</p>
+                </div>
+                 <div class="contact-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>gayatri@example.com</p>
+                </div>
+                 <div class="contact-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3>Website</h3>
+                    <p>gayuportflio.onrender.com</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <div class="contact-card">
+                    <div class="icon-box"><i class="fa-solid fa-globe"></i></div>
+                    <h3>Website</h3>
+                    <p><a href="#">yoursite.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+              
+
+   <!-- 10-page -->
+    <section class="contact-form-container">
+    <div class="contact-wrapper">
+        <div class="contact-image">
+            <img src="https://preview.colorlib.com/theme/ronaldo/images/about.jpg" alt="">
+        </div>
+
+        <div class="contact-form">
+            <form id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Your Name"  value="<%=send.name%>"  required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Your Email"  value="<%=send.email%>"   required>
+                </div>
+                <div class="input-group">
+                    <input type="text" id="subject" placeholder="Subject"  value="<%=send.sub%>"
+ required>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" placeholder="Message" rows="6"  value="<%=send.mess%>" required></textarea>
+                </div>
+                <button type="submit" class="send-btn">SEND MESSAGE</button>
+            </form>
+        </div>
+    </div>
+</section>
+               
+            
+       <footer class="main-footer">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h3>About</h3>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Links</h3>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Home</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> About</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Services</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Projects</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Web Design</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Web Development</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Business Strategy</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Data Analysis</a></li>
+                <li><a href="#"><i class="fa-solid fa-arrow-right-long"></i> Graphic Design</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col contact-info">
+            <h3>Have a Questions?</h3>
+            <p><i class="fa-solid fa-location-dot"></i> 203 Fake St. Mountain View, San Francisco, California, USA</p>
+            <p><i class="fa-solid fa-phone"></i> +2 392 3929 210</p>
+            <p><i class="fa-solid fa-envelope"></i> info@yourdomain.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>Copyright ©2026 All rights reserved | This template is made with ❤️ by Ronaldo</p>
+    </div>
+</footer>    
+
+
+
+
+    <script >
+        // const words = ["Photographer", "Web Developer", "Designer"];
+        const words = [
+   "<%= slider.slider_typing_sen1 %>",
+   "<%= slider.slider_typing_sen2 %>",
+   "<%= slider.slider_typing_sen3 %>"
+];
+let i = 0;
+let counter = 0;
+let currentWord = "";
+let letter = "";
+
+(function type() {
+    if (counter === words.length) {
+        counter = 0;
+    }
+    currentWord = words[counter];
+    letter = currentWord.slice(0, ++i);
+
+    document.getElementById("typing").textContent = letter;
+
+    if (letter.length === currentWord.length) {
+        counter++;
+        i = 0;
+        setTimeout(type, 2000); // Shabd purn jhalyaver 2 sec thambne
+    } else {
+        setTimeout(type, 150); // Typing speed
+    }
+})();
+
+// second page
+// Project counter animation
+function animateCounter(id, start, end, duration) {
+    let obj = document.getElementById(id);
+    let range = end - start;
+    let minTimer = 50;
+    let stepTime = Math.abs(Math.floor(duration / range));
+    stepTime = Math.max(stepTime, minTimer);
+    let startTime = new Date().getTime();
+    let endTime = startTime + duration;
+    let timer;
+
+    function run() {
+        let now = new Date().getTime();
+        let remaining = Math.max((endTime - now) / duration, 0);
+        let value = Math.round(end - (remaining * range));
+        obj.innerHTML = value;
+        if (value == end) {
+            clearInterval(timer);
+        }
+    }
+
+    timer = setInterval(run, stepTime);
+}
+
+// Jyaveleas user scroll karun About section paryant yeil tyaveleas trigger hoil
+window.onload = function() {
+    animateCounter("project-count", 0, 120, 2000); // 120 projects
+};
+
+
+// 3rd page
+
+// Nav links highlight karnyasathi jenvha apan scroll karto
+window.addEventListener('scroll', () => {
+    let current = '';
+    const sections = document.querySelectorAll('.resume-section');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        if (pageYOffset >= sectionTop - 100) {
+            current = section.getAttribute('id');
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').includes(current)) {
+            link.classList.add('active');
+        }
+    });
+});
+
+// 6-page
+const counters = document.querySelectorAll('.counter');
+const speed = 200; // Speed kam-jast karu shakta
+
+const startCounters = () => {
+    counters.forEach(counter => {
+        const updateCount = () => {
+            const target = +counter.getAttribute('data-target');
+            const count = +counter.innerText;
+            const inc = target / speed;
+
+            if (count < target) {
+                counter.innerText = Math.ceil(count + inc);
+                setTimeout(updateCount, 15);
+            } else {
+                counter.innerText = target;
+            }
+        };
+        updateCount();
+    });
+};
+
+// Intersection Observer (Scroll kelyavar animation suru honyasathi)
+const observer = new IntersectionObserver((entries) => {
+    if(entries[0].isIntersecting) {
+        startCounters();
+    }
+}, { threshold: 0.5 });
+
+observer.observe(document.querySelector('.stats-section'));
+
+// 7-page
+document.querySelector('.contact-form form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you! Tumcha message amhala milala aahe.');
+    this.reset(); // Form clear karel
+});
+
+// 9 page
+// कार्डवर क्लिक केल्यावर कन्सोलो मेसेज दाखवण्यासाठी (पर्यायी)
+document.querySelectorAll('.contact-card').forEach(card => {
+    card.addEventListener('click', () => {
+        console.log("You clicked on: " + card.querySelector('h3').innerText);
+    });
+});
+  
+//    10-page
+
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    // Form values ghene
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const subject = document.getElementById('subject').value;
+    const message = document.getElementById('message').value;
+
+    // Sadhyapurti alert dakhvne
+    alert(`Dhanyavad ${name}! Tumcha sandesh pathvla gela aahe.`);
+
+    // Form clear karne
+    this.reset();
+});
+    </script>
+</body>
+</html>

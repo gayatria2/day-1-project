@@ -1,0 +1,63 @@
+https://preview.colorlib.com/theme/ronaldo/
+	User-Side(website)
+		single page
+			menu->Change-logo->one time insert
+			slider->change-info->one time insert
+			About->Change->name,dob,address,zip,email,mobile,photo->One
+			Skill-logo->Change->img->multi
+			Education->Change->icon,year,degree,uni,desc->Multi
+			Experience->Change->icon,year,role,comp,desc->Multi
+			Skills->Change->per(%),Tech name,leval->Multi
+			Awards->Change->icon,year,a name, a comp,desc->Multi
+			Services->Change->icon,ser name,ser desc->Multi
+			Projects->Change->img,title,desc->Multi
+			Counter->Change->C value,C name->Multi
+			Blog->Change->img,title,date,author,desc->multi
+			Banner->Static
+			Contact->Change->address,phone,email,website,social media->One
+			Contact Form->Static
+			Footer->Static
+
+	Admin-Side
+		login
+		Dashboard
+			Menu->
+				My Logo->
+					Form->Update
+				slider->
+					Form->update
+				About->	
+					Form->Update
+				Skill->
+					insert form
+					select table
+					update form
+					delete btn
+				Education->
+					Form
+					List->update & delete
+				Experience->
+					Form
+					List->update & delete
+				Skills->
+					Form
+					List->update & delete
+				Awards->
+					Form
+					List->update & delete
+				Services->
+					Form
+					List->update & delete
+				Projects->
+					Form
+					List->update & delete
+				Counter->
+					Form
+					List->update & delete
+				Blog->
+					Form
+					List->update & delete
+				Contact->
+					Form->Update
+
+		logout

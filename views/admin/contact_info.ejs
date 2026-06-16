@@ -1,0 +1,156 @@
+<%- include('header.ejs'); %>
+<%- include('nav.ejs'); %>
+
+<div class="container py-5">
+
+    <!-- Contact Form -->
+
+    <div class="row justify-content-center mb-5">
+
+        <div class="col-md-6">
+
+            <div class="card shadow-lg border-0 rounded-4 p-4">
+
+                <h2 class="fw-bold text-center mb-4">
+                    Add Contact Info
+                </h2>
+
+                <form action="/admin/save_contact_info" method="post">
+
+                    <!-- Icon -->
+
+                    <div class="mb-3">
+
+                        <label class="form-label fw-semibold">
+                            Icon
+                        </label>
+
+                        <input type="text"
+                               name="icon"
+                               class="form-control"
+                               placeholder="fa-phone">
+
+                    </div>
+
+
+                    <!-- Title -->
+
+                    <div class="mb-3">
+
+                        <label class="form-label fw-semibold">
+                            Title
+                        </label>
+
+                        <input type="text"
+                               name="title"
+                               class="form-control"
+                               placeholder="Phone">
+
+                    </div>
+
+
+                    <!-- Details -->
+
+                    <div class="mb-4">
+
+                        <label class="form-label fw-semibold">
+                            Details
+                        </label>
+
+                        <input type="text"
+                               name="details"
+                               class="form-control"
+                               placeholder="+91 00000 00000">
+
+                    </div>
+
+
+                    <!-- Button -->
+
+                    <button class="btn btn-primary w-100 py-2 fw-bold">
+
+                        Save Contact Info
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Contact List -->
+
+    <div class="row">
+
+        <div class="col-md-12">
+
+            <div class="card shadow-lg border-0 rounded-4 p-4">
+
+                <h2 class="fw-bold mb-4">
+                    All Contact Info
+                </h2>
+
+                <div class="table-responsive">
+
+                    <table class="table table-hover align-middle">
+
+                        <thead class="table-dark">
+
+                            <tr>
+
+                                <th>ID</th>
+                                <th>Icon</th>
+                                <th>Title</th>
+                                <th>Details</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+                            <% for(var i = 0; i < contact_info.length; i++){ %>
+
+                            <tr>
+
+                                <td>
+                                    <%= contact_info[i].contact_id %>
+                                </td>
+
+                                <td>
+                                    <i class="fa-solid <%= contact_info[i].icon %>"></i>
+                                </td>
+
+                                <td>
+                                    <%= contact_info[i].title %>
+                                </td>
+
+                                <td>
+                                    <%= contact_info[i].details %>
+                                </td>
+
+                            </tr>
+
+                            <% } %>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<%- include('footer.ejs'); %>

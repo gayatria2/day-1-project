@@ -1,0 +1,29 @@
+<%- include('header.ejs'); %>
+<%- include('nav.ejs'); %>
+      <!-- partial -->
+<div class="main-panel">
+    <div class="content-wrapper">
+    <h1> welcome  slider</h1>
+    <div class="row">
+        <div class="col-12">
+            <form action="/admin/slider_update" method="post">
+                <label>Slider first page</label>
+                <input type="text"  name="slider_title_first" value="<%=data.slider_title_first%>"  class="form-control mt-3"/>
+                <label>Slider Big Title</label>
+                <input type="text"  name="slider_title_big"  value="<%=data.slider_title_big%>" class="form-control mt-3"/>
+                <label>I'am Sentence 1st</label>
+                <input type="text"  name="slider_typing_sen1" value="<%=data.slider_typing_sen1%>"  class="form-control mt-3"/>
+                 <label>I'am Sentence 2nd</label>
+                <input type="text" name="slider_typing_sen2"   value="<%=data.slider_typing_sen2%>"class="form-control mt-3"/>
+                 <label>I'am Sentence 3rd</label>
+                <input type="text" name="slider_typing_sen3"  value="<%=data.slider_typing_sen3%>" class="form-control mt-3"/>
+                <button class="btn btn-primary mt-4">Slider Update Save</button>
+            </form>
+        </div>
+    </div>
+
+</div>
+</div>
+
+<%- include('footer.ejs'); %>
+

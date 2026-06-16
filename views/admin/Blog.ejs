@@ -1,0 +1,59 @@
+<%- include('header.ejs'); %>
+<%- include('nav.ejs'); %>
+      <!-- partial -->
+<div class="main-panel">
+    <div class="content-wrapper">
+    
+     <div class="row">
+        <div class="col-12 p-4 border bg-secondary" >
+            <h2>Blog Form Add Page</h2>
+            <form action="/admin/Blog_save" method="post" enctype="multipart/form-data" >
+                <label>Choose New Photo</label>
+                <input type="file" name="blog_photo" class="form-control"/>
+                 <label>Blog_title</label>
+                <input type="text" name="blog_title" class="form-control"/>
+                  <label>Description</label>
+                <input type="text" name="description" class="form-control"/>
+                 <label>Blog_date</label>
+                <input type="date" name="blog_date" class="form-control"/>
+                 <label>Author</label>
+                <input type="text" name="author" class="form-control"/>
+                
+                <button class="btn btn-primary mt-4">Save</button>
+             </form>
+        </div>
+        <div class="col-12" p-4>
+            <h2>Blog  Element List</h2>
+            <table border="1" width="100%" >
+                <tr>
+                    <th>Sr .No</th>
+                    <th>Photo</th>
+                    <th>Blog_title</th>
+                     <th>Description</th>
+                      <th>Blog_date</th>
+                       <th>Author</th>
+                    </tr>
+                      <% for(var i=0; i<data.length;i++){ %>
+                    <tr>
+                        <td><%= i+1 %></td>
+                           
+
+                        <td>
+                            <img src="/images/<%=data[i].blog_photo%>" height="100px"/>
+                        </td>
+                        <td><%= data[i].blog_title %></td>
+                           <td><%= data[i].description %></td>
+                           <td><%= data[i].blog_date %></td>
+                           <td><%= data[i].author %></td>
+                        <td>
+                            <a><button class="btn btn-primary">Delete</button></a>
+                              <a><button class="btn btn-primary">Edit</button></a>
+
+                        </td>
+                    </tr>
+               <% } %>
+                
+            </table>
+        </div>
+</div>
+<%- include('footer.ejs'); %>

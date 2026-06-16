@@ -1,0 +1,35 @@
+<%- include('header.ejs'); %>
+<%- include('nav.ejs'); %>
+      <!-- partial -->
+<div class="main-panel">
+    <div class="content-wrapper">
+         <div class="row">
+        <div class="col-12">
+            <h1> Message Page Data Update </h1>
+           <form action="/admin/save_send" method="post">
+
+                 <label>Name</label>
+                <input type="text"   class="form-control mt-3" name="name"  value="<%=data.name%>" />
+                 <label>Email</label>
+                <input type="text" class="form-control mt-3"  name="email"  value="<%=data.email%>"/>
+                
+                 <label>Subject</label>
+              <input type="text"  class="form-control mt-3" name="sub"  value="<%=data.sub%>"/>
+               <label>Message</label>
+                <input type="text"  class="form-control mt-3" name="mess"  value="<%=data.mess%>"/>
+
+
+               <button class="btn btn-primary mt-4">SEND MESSAGE</button>
+
+                
+
+</form>
+        </div>
+    </div>
+
+</div>
+</div>
+
+    
+</div>
+<%- include('footer.ejs'); %>
